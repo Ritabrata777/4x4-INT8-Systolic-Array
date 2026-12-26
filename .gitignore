@@ -1,0 +1,29 @@
+# Compiled Icarus Verilog simulation executables
+sim.out
+*.vvp
+*.out
+simv*
+
+# Generated waveform files
+*.vcd
+*.lxt
+*.lxt2
+*.fst
+*.ghw
+*.gtkw
+
+# Synthesis / FPGA / EDA tool artifacts
+*.log
+*.jou
+*.pb
+*.wdb
+*.str
+.Xil/
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
